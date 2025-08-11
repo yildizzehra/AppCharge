@@ -1,0 +1,23 @@
+{
+  "name": "Şarj İstasyonları",
+  "short_name": "Şarj İstasyonları",
+  "description": "Elektrikli araç şarj istasyonları ve rota planlama uygulaması",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "./assets/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

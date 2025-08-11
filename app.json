@@ -1,29 +1,36 @@
 {
   "expo": {
-    "name": "MyNewProject",
-    "slug": "MyNewProject",
+    "name": "Şarj İstasyonları",
+    "slug": "sarz-istasyonlari",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sarzistasyonlari.app"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "package": "com.sarzistasyonlari.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "owner": "zehrayildiz",
+    "extra": {
+      "eas": {
+        "projectId": "550e8400-e29b-41d4-a716-446655440000"
+      }
     }
   }
 }
